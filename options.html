@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SERP URL Blocker</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body class="options">
+  <header>
+    <img src="icons/icon48.png" width="32" height="32" alt="">
+    <h1 data-i18n="appName"></h1>
+    <span id="status" style="margin-left:auto"></span>
+  </header>
+
+  <section>
+    <h2 data-i18n="secFilters"></h2>
+    <p class="muted" data-i18n-html="filtersHelp"></p>
+    <details>
+      <summary data-i18n="rulesHelpTitle"></summary>
+      <div data-i18n-html="rulesHelp"></div>
+    </details>
+    <div class="toolbar">
+      <button id="addBlack" data-i18n="addBlack"></button>
+      <button id="addWhite" data-i18n="addWhite"></button>
+      <button id="addPri" data-i18n="addPri"></button>
+      <button id="addText" data-i18n="addText"></button>
+      <button id="fromUrl" data-i18n="fromUrl"></button>
+      <button id="syncAll" data-i18n="srcAll"></button>
+      <span class="grow"></span>
+      <button id="importAll" data-i18n="filtersImport"></button>
+      <button id="exportAll" data-i18n="filtersExport"></button>
+      <input type="file" id="importAllFile" accept=".json,application/json" hidden>
+    </div>
+    <div id="urlForm" class="urlform" hidden>
+      <div class="muted" data-i18n="fromUrlHelp"></div>
+      <input type="text" id="uUrl" data-i18n-placeholder="srcPh" spellcheck="false">
+      <div class="toolbar">
+        <input type="text" id="uName" data-i18n-placeholder="fromUrlName">
+        <select id="uType">
+          <option value="blacklist" data-i18n="typeBlack"></option>
+          <option value="whitelist" data-i18n="typeWhite"></option>
+          <option value="priority" data-i18n="typePri"></option>
+          <option value="text" data-i18n="typeText"></option>
+        </select>
+        <button id="uGo" class="primary" data-i18n="fromUrlCreate"></button>
+      </div>
+    </div>
+    <div id="filters"></div>
+  </section>
+
+  <section>
+    <h2 data-i18n="secGeneral"></h2>
+    <label class="check"><input type="checkbox" id="enabled"><span data-i18n="enabled"></span></label>
+    <label class="check"><input type="checkbox" id="showButton"><span data-i18n="showBtn"></span></label>
+    <label class="check"><input type="checkbox" id="priorityHighlight"><span data-i18n="priHighlight"></span></label>
+    <div style="margin:10px 0 4px"><label for="mode" data-i18n="modeLabel"></label></div>
+    <select id="mode">
+      <option value="hide" data-i18n="modeHide"></option>
+      <option value="placeholder" data-i18n="modePh"></option>
+    </select>
+    <div style="margin:10px 0 4px"><label for="lang" data-i18n="langLabel"></label></div>
+    <select id="lang">
+      <option value="auto" data-i18n="langAuto"></option>
+      <option value="en">English</option>
+      <option value="ja">日本語</option>
+      <option value="zh_CN">简体中文</option>
+    </select>
+  </section>
+
+  <section>
+    <h2 data-i18n="secEngines"></h2>
+    <div class="engines" id="engines"></div>
+    <h2 style="margin-top:14px" data-i18n="secSearxng"></h2>
+    <p class="muted" data-i18n="searxngHelp"></p>
+    <textarea id="searxngHosts" rows="3" spellcheck="false" placeholder="searx.example.org"></textarea>
+    <h2 style="margin-top:14px" data-i18n="secDomainMap"></h2>
+    <p class="muted" data-i18n="domainMapHelp"></p>
+    <textarea id="domainMap" rows="5" spellcheck="false" placeholder="old-site.example.com new-site.example.com"></textarea>
+  </section>
+
+  <section>
+    <h2 data-i18n="secBackup"></h2>
+    <p class="muted" data-i18n="backupHelp"></p>
+    <p id="bundled" class="muted"></p>
+    <div class="toolbar">
+      <button id="exportSettings" data-i18n="exportSettings"></button>
+      <button id="importSettings" data-i18n="importSettings"></button>
+      <input type="file" id="importSettingsFile" accept=".json,application/json" hidden>
+    </div>
+    <div class="toolbar">
+      <button id="exportDefaults" class="primary" data-i18n="exportDefaults"></button>
+      <button id="exportPackage" class="primary" data-i18n="exportPackage"></button>
+      <span class="grow"></span>
+      <button id="resetDefaults" class="danger" data-i18n="resetDefaults"></button>
+    </div>
+    <div style="margin:10px 0 4px"><label for="proxyBase" data-i18n="proxyLabel"></label></div>
+    <input type="text" id="proxyBase" spellcheck="false">
+  </section>
+
+  <script src="defaults.js"></script>
+  <script src="common.js"></script>
+  <script src="i18n.js"></script>
+  <script src="zip.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+[data-sub-blocked="hide"],
+[data-sub-blocked="ph"] {
+  display: none !important;
+}
+
+.sub-ph {
+  all: initial;
+  display: block;
+  box-sizing: border-box;
+  margin: 6px 0;
+  padding: 4px 10px;
+  border-left: 3px solid rgba(128, 128, 128, 0.55);
+  background: rgba(128, 128, 128, 0.12);
+  color: #777;
+  font: 12px/1.6 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Microsoft YaHei", sans-serif;
+  list-style: none;
+}
+
+.sub-ph-b {
+  all: initial;
+  margin-left: 10px;
+  color: #1a73e8;
+  font: 12px/1.6 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Microsoft YaHei", sans-serif;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.sub-btn {
+  all: initial;
+  position: fixed;
+  z-index: 2147483647;
+  display: none;
+  width: 22px;
+  height: 22px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  background: #d93025;
+  color: #fff;
+  font: 700 15px/22px system-ui, sans-serif;
+  text-align: center;
+  cursor: pointer;
+  opacity: 0.85;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+.sub-btn.sub-allow {
+  background: #188038;
+}
+
+.sub-btn:hover {
+  opacity: 1;
+}
+
+.sub-toast {
+  all: initial;
+  position: fixed;
+  z-index: 2147483647;
+  left: 16px;
+  bottom: 16px;
+  max-width: calc(100vw - 32px);
+  box-sizing: border-box;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #323232;
+  color: #fff;
+  font: 13px/1.5 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Microsoft YaHei", sans-serif;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.sub-toast button {
+  all: initial;
+  margin-left: 14px;
+  color: #8ab4f8;
+  font: 600 13px/1.5 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Microsoft YaHei", sans-serif;
+  cursor: pointer;
+}
+
+.sub-btn.sub-star {
+  background: #f9ab00;
+  font-size: 12px;
+}
+
+[data-sub-pri] {
+  box-shadow: inset 3px 0 0 #f9ab00;
+  background-color: rgba(249, 171, 0, 0.08);
+  border-radius: 6px;
+}
